@@ -1,100 +1,301 @@
-1|cobalt.tools|ok|200|https://cobalt.tools/
-2|justwatch.com|ok|200|https://www.justwatch.com/
-3|archive.org|ok|200|https://archive.org/
-4|archive.ph|ok|200|https://archive.ph/
-5|tunefind.com|ok|403|https://www.tunefind.com/
-6|radio.garden|ok|200|https://radio.garden/
-7|musicforprogramming.net|ok|200|https://musicforprogramming.net/
-8|mynoise.net|ok|200|https://mynoise.net/
-9|summarize.tech|ok|200|https://www.summarize.tech/
-10|subtitlecat.com|ok|200|https://subtitlecat.com/
-11|photopea.com|ok|200|https://www.photopea.com/
-12|remove.bg|ok|200|https://www.remove.bg/
-13|cleanup.pictures|ok|200|https://cleanup.pictures/
-14|unscreen.com|fail|000|DNS_FAIL
-15|squoosh.app|ok|200|https://squoosh.app/
-16|tinypng.com|ok|200|https://tinypng.com/
-17|tineye.com|ok|200|https://tineye.com/
-18|unsplash.com|ok|401|https://unsplash.com/.within.website?redir=%2F
-19|pexels.com|ok|403|https://www.pexels.com/
-20|pixabay.com|ok|403|https://pixabay.com/
-21|undraw.co|ok|200|https://undraw.co/
-22|heroicons.com|ok|200|https://heroicons.com/
-23|lucide.dev|ok|200|https://lucide.dev/
-24|coolors.co|ok|200|https://coolors.co/
-25|tinywow.com|ok|200|https://tinywow.com/
-26|smallpdf.com|ok|200|https://smallpdf.com/
-27|ilovepdf.com|ok|200|https://www.ilovepdf.com/
-28|pdfdrive.com|ok|200|https://www.pdfdrive.com/
-29|pdf24.org|ok|200|https://www.pdf24.org/en/
-30|sejda.com|ok|200|https://www.sejda.com/
-31|gutenberg.org|ok|200|https://gutenberg.org/
-32|openculture.com|ok|200|https://www.openculture.com/
-33|libgen.li|ok|200|https://libgen.li/
-34|sci-hub.al|ok|200|https://sci-hub.al/
-35|annas-archive.org|fail|000|DNS_FAIL
-36|standardebooks.org|ok|200|https://standardebooks.org/
-37|coursera.org|ok|200|https://www.coursera.org/
-38|edx.org|ok|200|https://www.edx.org/
-39|khanacademy.org|ok|200|https://www.khanacademy.org/
-40|freecodecamp.org|ok|200|https://www.freecodecamp.org/
-41|theodinproject.com|ok|200|https://www.theodinproject.com/
-42|cs50.harvard.edu|ok|200|https://www.edx.org/cs50
-43|elicit.com|ok|403|https://elicit.com/
-44|consensus.app|ok|403|https://consensus.app/
-45|connectedpapers.com|ok|200|https://www.connectedpapers.com/index.html
-46|semanticscholar.org|ok|200|https://www.semanticscholar.org/
-47|scispace.com|ok|200|https://scispace.com/
-48|researchrabbit.ai|ok|200|https://www.researchrabbit.ai/
-49|scholar.google.com|ok|200|https://scholar.google.com/
-50|regex101.com|ok|200|https://regex101.com/
-51|codebeautify.org|ok|200|https://codebeautify.org/
-52|explainshell.com|ok|200|https://explainshell.com/
-53|carbon.now.sh|ok|200|https://carbon.now.sh/
-54|ray.so|ok|000|https://ray.so/
-55|phind.com|ok|403|https://phind.com/
-56|devdocs.io|ok|200|https://devdocs.io/
-57|caniuse.com|ok|200|https://caniuse.com/
-58|jsonformatter.org|ok|200|https://jsonformatter.org/
-59|transform.tools|ok|200|https://transform.tools/
-60|crontab.guru|ok|200|https://crontab.guru/
-61|shields.io|ok|200|https://shields.io/
-62|excalidraw.com|ok|200|https://excalidraw.com/
-63|tldraw.com|ok|200|https://www.tldraw.com/
-64|miro.com|ok|200|https://miro.com/
-65|notion.so|ok|200|https://www.notion.com/
-66|obsidian.md|ok|200|https://obsidian.md/
-67|cryptpad.fr|ok|200|https://cryptpad.fr/
-68|temp-mail.org|ok|403|https://temp-mail.org/
-69|10minutemail.com|ok|403|https://10minutemail.com/
-70|privnote.com|ok|403|https://privnote.com/
-71|file.io|ok|200|https://www.file.io/
-72|accountkiller.com|ok|200|https://www.accountkiller.com/en/home
-73|simplelogin.io|ok|200|https://simplelogin.io/
-74|crypt.ee|ok|200|https://crypt.ee/
-75|haveibeenpwned.com|ok|200|https://haveibeenpwned.com/
-76|virustotal.com|ok|200|https://www.virustotal.com/gui/
-77|downdetector.com|ok|403|https://downdetector.com/
-78|urlvoid.com|ok|200|https://www.urlvoid.com/
-79|whoer.net|ok|403|https://whoer.net/
-80|wolframalpha.com|ok|200|https://www.wolframalpha.com/
-81|alternativeto.net|ok|403|https://alternativeto.net/
-82|flightradar24.com|ok|403|https://flightradar24.com/
-83|camelcamelcamel.com|ok|403|https://camelcamelcamel.com/
-84|fast.com|ok|200|https://fast.com/
-85|speedtest.net|ok|200|https://www.speedtest.net/
-86|wetransfer.com|ok|200|https://wetransfer.com/
-87|fakespot.com|ok|200|https://blog.mozilla.org/en/mozilla/building-whats-next/
-88|xe.com|ok|200|https://www.xe.com:443/
-89|timeanddate.com|ok|403|https://timeanddate.com/
-90|taxifarefinder.com|ok|200|https://www.taxifarefinder.com/
-91|hemingwayapp.com|ok|200|https://hemingwayapp.com/
-92|languagetool.org|ok|200|https://languagetool.org/
-93|deepl.com|ok|200|https://www.deepl.com/en/translator
-94|quillbot.com|ok|200|https://quillbot.com/
-95|perplexity.ai|ok|403|https://www.perplexity.ai/
-96|claude.ai|ok|403|https://claude.ai/
-97|you.com|ok|200|https://you.com/home
-98|rytr.me|ok|200|https://rytr.me/
-99|audiomass.co|ok|200|https://audiomass.co/
-100|clipchamp.com|ok|200|https://clipchamp.com/en/
+n	site	status	http	final_url	page_title	checked_via
+1	cobalt.tools	ok	200	https://cobalt.tools/	cobalt	direct
+2	justwatch.com	ok	200	https://www.justwatch.com/	JustWatch - The Streaming Guide	direct
+3	archive.org	ok	200	https://archive.org/	Internet Archive: Digital Library of Free &amp; Borrowable Texts, Movies, Music &amp; Wayb	direct
+4	archive.ph	ok	200	https://archive.ph/	Webpage archive	direct
+5	tunefind.com	bot-wall	403	https://www.tunefind.com/	Just a moment...	direct
+6	radio.garden	ok	200	https://radio.garden/	Radio Garden – Explore live radio by rotating the globe	direct
+7	musicforprogramming.net	ok	200	https://musicforprogramming.net/		direct
+8	mynoise.net	ok	200	https://mynoise.net/	myNoise: Soundscapes for Focus, Sleep & Calm	direct
+9	summarize.tech	bot-wall	503	https://www.summarize.tech/	503: SERVICE_UNAVAILABLE	direct
+10	subtitlecat.com	ok	200	https://subtitlecat.com/	Subtitle Cat – Download and translate subtitles in 100+ languages	direct
+11	audiomass.co	ok	200	https://audiomass.co/	AudioMass - Audio Editor	direct
+12	clipchamp.com	ok	200	https://clipchamp.com/en/	Online video editor by Microsoft Clipchamp	direct
+13	tubi.tv	ok	200	https://gdpr.tubi.tv/html5-ott		direct
+14	kanopy.com	ok	200	https://www.kanopy.com/		direct
+15	freesound.org	ok	200	https://freesound.org/	Freesound	direct
+16	incompetech.com	ok	200	https://incompetech.com/	incompetech by Kevin MacLeod	direct
+17	vocalremover.org	bot-wall	403	https://vocalremover.org/	Just a moment...	direct
+18	pluto.tv	ok	200	https://pluto.tv/intl/		direct
+19	soundcloud.com	ok	200	https://soundcloud.com/	Stream and listen to music online for free with SoundCloud	direct
+20	bensound.com	ok	200	https://www.bensound.com/	Music for Video Creators - Hear the Difference	direct
+21	uppbeat.io	bot-wall	429	https://uppbeat.io/	Vercel Security Checkpoint	direct
+22	sound-effects.bbcrewind.co.uk	ok	200	https://sound-effects.bbcrewind.co.uk/	BBC Rewind - Sound Effects	direct
+23	freemusicarchive.org	ok	200	https://freemusicarchive.org/	Royalty free music and 'free to download' music - Free Music Archive	direct
+24	photopea.com	ok	200	https://www.photopea.com/	Photopea | Online Photo Editor	reader
+25	pixian.ai	ok	200	https://pixian.ai/	Remove Background from Image, Free, No Signup - Pixian.AI	direct
+26	cleanup.pictures	ok	200	https://cleanup.pictures/	Cleanup.pictures - Remove objects, people, text and defects from any picture for free	direct
+27	kapwing.com	ok	200	https://www.kapwing.com/tools/remove-background	Remove Background From Video Online — AI Video BG Remover	direct
+28	squoosh.app	ok	200	https://squoosh.app/	Squoosh	direct
+29	tinypng.com	ok	200	https://tinypng.com/	TinyPNG – Image Compressor: AVIF, JPEG XL, WebP, PNG, JPEG	direct
+30	tineye.com	bot-wall	403	https://tineye.com/	TinEye - Please wait a moment.	direct
+31	undraw.co	ok	200	https://undraw.co/	unDraw - Open source illustrations for any idea	reader
+32	heroicons.com	ok	200	https://heroicons.com/	Heroicons	direct
+33	lucide.dev	ok	200	https://lucide.dev/	Lucide	direct
+34	coolors.co	ok	200	https://coolors.co/	Coolors - The super fast color palettes generator!	direct
+35	canva.com	bot-wall	403	https://www.canva.com/	Canva	direct
+36	figma.com	ok	200	https://www.figma.com/	Figma: The collaborative canvas for design, code, and AI	direct
+37	gimp.org	ok	200	https://www.gimp.org/	GIMP - GNU Image Manipulation Program	direct
+38	inkscape.org	ok	200	https://inkscape.org/	Inkscape - Draw Freely. | Inkscape	direct
+39	upscayl.org	ok	200	https://upscayl.org/	Upscayl - AI Image Upscaler	direct
+40	ezgif.com	ok	200	https://ezgif.com/	Ezgif - free online animated GIF editor	direct
+41	svgrepo.com	ok	200	https://www.svgrepo.com/	SVG Repo - Free SVG Vectors and Icons	direct
+42	simpleicons.org	ok	200	https://simpleicons.org/	Simple Icons	reader
+43	iconify.design	ok	200	https://iconify.design/	Iconify Design: All popular icon sets, one framework.	direct
+44	tabler.io	ok	200	https://tabler.io/icons	Tabler Icons: 6850+ free vector icons for web design	direct
+45	phosphoricons.com	ok	200	https://phosphoricons.com/	Phosphor Icons	direct
+46	flaticon.com	bot-wall	403	https://www.flaticon.com/	That request didn't go through. Our security filter flagged something. You don't have perm	direct
+47	thenounproject.com	ok	200	https://thenounproject.com/	10M Free Icons &amp; Stock Photos | SVG &amp; PNG | Download Today	direct
+48	streamlinehq.com	bot-wall	429	https://www.streamlinehq.com/	Vercel Security Checkpoint	direct
+49	uiverse.io	bot-wall	403	https://uiverse.io/	Attention Required! | Cloudflare	direct
+50	heropatterns.com	ok	200	https://heropatterns.com/	Hero Patterns	reader
+51	shapedivider.app	ok	200	https://www.shapedivider.app/	Shape Divider App	direct
+52	fffuel.co	ok	200	https://www.fffuel.co/	Free SVG generators, color tools &amp; web design tools	direct
+53	cssgradient.io	ok	200	https://cssgradient.io/	CSS Gradient – Generator, Maker, and Background	direct
+54	uigradients.com	ok	200	https://uigradients.com/	uiGradients - Beautiful colored gradients	direct
+55	realtimecolors.com	ok	200	https://www.realtimecolors.com/	Realtime Colors	direct
+56	webaim.org	ok	200	https://webaim.org/resources/contrastchecker/	WebAIM: Contrast Checker	direct
+57	opendoodles.com	ok	200	https://www.opendoodles.com/	Open Doodles	direct
+58	humaaans.com	ok	200	https://www.humaaans.com/	Humaaans: Mix-&amp;-Match illustration library	direct
+59	openpeeps.com	ok	200	https://www.openpeeps.com/	Open Peeps, Hand-Drawn Illustration Library	direct
+60	drawkit.com	ok	200	https://www.drawkit.com/	DrawKit - Beautiful 2D &amp; 3D Illustrations and Icons	direct
+61	storyset.com	ok	200	https://storyset.com/	Storyset | Customize, animate and download illustration for free	direct
+62	manypixels.co	ok	200	https://www.manypixels.co/gallery	ManyPixels | Free Illustrations &amp; Clip Art	direct
+63	unsplash.com	bot-wall	401	https://unsplash.com/.within.website?redir=%2F	Checking your browser before accessing unsplash.com	direct
+64	pexels.com	bot-wall	403	https://www.pexels.com/	Just a moment...	direct
+65	pixabay.com	bot-wall	403	https://pixabay.com/	Just a moment...	direct
+66	coverr.co	ok	200	https://coverr.co/	Download Free HD &amp; 4K Stock Videos, Music &amp; AI Tools	direct
+67	mixkit.co	ok	200	https://mixkit.co/	Mixkit - Awesome free assets for your next video project	direct
+68	isorepublic.com	ok	200	https://isorepublic.com/videos/	Royalty Free High-Resolution Stock Videos Footage | ISO Republic	direct
+69	openverse.org	bot-wall	403	https://openverse.org/	Just a moment...	direct
+70	burst.shopify.com	ok	200	https://www.shopify.com/stock-photos	20,000+ Free Stock Photos and Royalty-Free Images	direct
+71	kaboompics.com	bot-wall	403	https://kaboompics.com/	Attention Required! | Cloudflare	direct
+72	gratisography.com	ok	200	https://gratisography.com/	Gratisography - Free High-Resolution Photos	reader
+73	stocksnap.io	bot-wall	403	https://stocksnap.io/	Just a moment...	direct
+74	nappy.co	ok	200	https://nappy.co/	Nappy | Beautifully Diverse Stock Photos	direct
+75	commons.wikimedia.org	ok	200	https://commons.wikimedia.org/wiki/Main_Page	Wikimedia Commons	direct
+76	images.nasa.gov	ok	200	https://images.nasa.gov/		direct
+77	fonts.google.com	ok	200	https://fonts.google.com/	Browse Fonts - Google Fonts	direct
+78	fontshare.com	ok	200	https://www.fontshare.com/		direct
+79	fontsquirrel.com	ok	200	https://www.fontsquirrel.com/	Free Fonts! Legit Free &amp; Quality | Font Squirrel	direct
+80	dafont.com	ok	200	https://www.dafont.com/	DaFont - Download fonts	direct
+81	fontlibrary.org	ok	200	https://fontlibrary.org/	FONTLIBRARY	direct
+82	velvetyne.fr	ok	200	https://velvetyne.fr/greve/	Velvetyne	direct
+83	theleagueofmoveabletype.com	ok	200	https://www.theleagueofmoveabletype.com/	The League of Moveable Type | The League of Moveable Type	direct
+84	typewolf.com	ok	200	https://www.typewolf.com/	What’s Trending in Type &middot; Typewolf	direct
+85	wordmark.it	ok	200	https://wordmark.it/	Wordmark - Helps you choose fonts!	direct
+86	tinywow.com	ok	200	https://tinywow.com/	Free AI Writing, PDF, Image, and other Online Tools - TinyWow	direct
+87	smallpdf.com	ok	200	https://smallpdf.com/	Smallpdf - A Free Solution to all your PDF Problems	direct
+88	ilovepdf.com	ok	200	https://www.ilovepdf.com/	iLovePDF | Online PDF tools for PDF lovers	direct
+89	pdf24.org	ok	200	https://www.pdf24.org/en/	Solutions for all PDF problems - 100% free - PDF24	direct
+90	sejda.com	ok	200	https://www.sejda.com/	Sejda helps with your PDF tasks	direct
+91	libreoffice.org	ok	200	https://www.libreoffice.org/	Free and private office suite, no forced AI — LibreOffice	direct
+92	pdfgear.com	ok	200	https://www.pdfgear.com/	PDFgear - Free PDF Editor Software & Online tools	direct
+93	dillinger.io	ok	200	https://dillinger.io/	Markdown Editor — Online, Free, with Live Preview | Dillinger	direct
+94	pandoc.org	ok	200	https://pandoc.org/	Pandoc - index	reader
+95	onlyoffice.com	ok	200	https://www.onlyoffice.com/	Private AI-powered office infrastructure | ONLYOFFICE	direct
+96	cloudconvert.com	ok	200	https://cloudconvert.com/	File Converter | CloudConvert	direct
+97	stackedit.io	ok	200	https://stackedit.io/	StackEdit – In-browser Markdown editor	direct
+98	hackmd.io	ok	200	https://hackmd.io/	HackMD: Your Collaborative Markdown Workspace for Knowledge Sharing	direct
+99	diffchecker.com	ok	200	https://www.diffchecker.com/	Compare text and find differences online or offline - Diffchecker	direct
+100	gutenberg.org	ok	200	https://www.gutenberg.org/	Free eBooks | Project Gutenberg	direct
+101	standardebooks.org	ok	200	https://standardebooks.org/	Standard Ebooks: Free and liberated ebooks, carefully produced for the true book lover	direct
+102	pdfdrive.com	ok	200	https://www.pdfdrive.com/	Drawing Cartoons & Comics for Dummies by Fairrington, Brian. - PDF Drive	reader
+103	open.umn.edu/opentextbooks	ok	200	https://open.umn.edu/opentextbooks	Open Textbook Library	direct
+104	hathitrust.org	bot-wall	403	https://www.hathitrust.org/	Just a moment...	direct
+105	openlibrary.org	ok	200	https://openlibrary.org/	Welcome to Open Library | Open Library	direct
+106	librivox.org	ok	200	https://librivox.org/	LibriVox | free public domain audiobooks	direct
+107	wikisource.org	ok	200	https://wikisource.org/wiki/Wikisource:Main_Page	Wikisource	direct
+108	doabooks.org	ok	200	https://doabooks.org/	Directory of Open Access Books | Directory of Open Access Books	direct
+109	openculture.com	ok	200	https://www.openculture.com/	The best free cultural &amp; educational media on the web - Open Culture	direct
+110	coursera.org	ok	200	https://www.coursera.org/	Coursera | Online Courses, Certificates, &amp; Degrees	direct
+111	edx.org	ok	200	https://www.edx.org/	edX | Online Courses, Certificates &amp; Degrees from Leading Institutions	direct
+112	khanacademy.org	ok	200	https://www.khanacademy.org/	Client Challenge	direct
+113	freecodecamp.org	ok	200	https://www.freecodecamp.org/		direct
+114	theodinproject.com	ok	200	https://www.theodinproject.com/	Your Career in Web Development Starts Here | The Odin Project	direct
+115	cs50.harvard.edu	ok	200	https://cs50.harvard.edu/x/	CS50x 2026	direct
+116	ocw.mit.edu	ok	200	https://ocw.mit.edu/	MIT OpenCourseWare | Free Online Course Materials	reader
+117	oyc.yale.edu	ok	200	https://oyc.yale.edu/	Welcome | Open Yale Courses	direct
+118	ted.com	ok	200	https://www.ted.com/	TED: Ideas change everything	direct
+119	duolingo.com	ok	200	https://www.duolingo.com/	Duolingo	direct
+120	musictheory.net	ok	200	https://www.musictheory.net/	musictheory.net	direct
+121	lichess.org	bot-wall	403	https://lichess.org/	Just a moment...	direct
+122	roadmap.sh	ok	200	https://roadmap.sh/	Developer Roadmaps - roadmap.sh	direct
+123	exercism.org	ok	200	https://exercism.org/	Exercism	direct
+124	sqlbolt.com	ok	200	https://sqlbolt.com/	SQLBolt - Learn SQL - Introduction to SQL	direct
+125	w3schools.com	ok	200	https://www.w3schools.com/	W3Schools Online Web Tutorials	direct
+126	geeksforgeeks.org	ok	200	https://www.geeksforgeeks.org/	GeeksforGeeks | Your All-in-One Learning Portal	direct
+127	scrimba.com	ok	200	https://scrimba.com/	Learn to code with Scrimba	direct
+128	frontendmentor.io	ok	200	https://www.frontendmentor.io/	Learn to Code for Free by Building Real-World Projects	direct
+129	leetcode.com	bot-wall	403	https://leetcode.com/	Just a moment...	direct
+130	hackerrank.com	ok	200	https://www.hackerrank.com/	HackerRank - Online Coding Tests and Technical Interviews	direct
+131	projecteuler.net	ok	200	https://projecteuler.net/	About - Project Euler	direct
+132	adventofcode.com	ok	200	https://adventofcode.com/	Advent of Code 2026	direct
+133	openstax.org	ok	200	https://openstax.org/	OpenStax	direct
+134	classcentral.com	bot-wall	403	https://www.classcentral.com/	Attention Required! | Cloudflare	direct
+135	fullstackopen.com	ok	200	https://fullstackopen.com/	Full stack open	reader
+136	javascript.info	ok	200	https://javascript.info/	The Modern JavaScript Tutorial	direct
+137	eloquentjavascript.net	ok	200	https://eloquentjavascript.net/	Eloquent JavaScript	direct
+138	automatetheboringstuff.com	ok	200	https://automatetheboringstuff.com/	Automate the Boring Stuff with Python - Automate the Boring Stuff with Python	direct
+139	realpython.com	bot-wall	403	https://realpython.com/	Just a moment...	direct
+140	codecademy.com	ok	200	https://www.codecademy.com/	Learn to Code - for Free | Codecademy	direct
+141	apps.ankiweb.net	ok	200	https://apps.ankiweb.net/	Anki - powerful, intelligent flashcards	reader
+142	scholar.google.com	ok	200	https://scholar.google.com/	Google Scholar	direct
+143	semanticscholar.org	ok	200	https://www.semanticscholar.org/	Semantic Scholar | AI-Powered Research Tool	direct
+144	connectedpapers.com	ok	200	https://www.connectedpapers.com/	Connected Papers | Find and explore academic papers	direct
+145	researchrabbit.ai	ok	200	https://www.researchrabbit.ai/	ResearchRabbit: AI Tool for Smarter, Faster Literature Reviews	direct
+146	elicit.com	ok	200	https://elicit.com/	Elicit: AI for research &amp; decision-making	direct
+147	consensus.app	ok	200	https://consensus.app/	Consensus: AI for Research	direct
+148	scispace.com	ok	202	https://scispace.com/		direct
+149	sci-hub.al	ok	200	https://sci-hub.al/	Sci-Hub	reader
+150	arxiv.org	ok	200	https://arxiv.org/	arXiv.org e-Print archive	direct
+151	pubmed.ncbi.nlm.nih.gov	ok	200	https://pubmed.ncbi.nlm.nih.gov/	PubMed	direct
+152	core.ac.uk	ok	200	https://core.ac.uk/	The world’s largest collection of open access research papers	reader
+153	zotero.org	ok	200	https://www.zotero.org/	Zotero | Your personal research assistant	direct
+154	ourworldindata.org	ok	200	https://ourworldindata.org/	Our World in Data	direct
+155	kaggle.com	ok	200	https://www.kaggle.com/	Kaggle: The World&#x2019;s AI Proving Ground	direct
+156	unpaywall.org	ok	200	https://unpaywall.org/	Unpaywall	direct
+157	datasetsearch.research.google.com	ok	200	https://datasetsearch.research.google.com/		direct
+158	data.gov	ok	200	https://data.gov/	Data.gov Home - Data.gov	direct
+159	huggingface.co	ok	200	https://huggingface.co/	Hugging Face – The AI community building the future.	direct
+160	regex101.com	ok	200	https://regex101.com/	regex101: Online Regex Tester, Builder, Converter &amp; Debugger	direct
+161	explainshell.com	ok	200	https://explainshell.com/	explainshell.com - match command-line arguments to their help text	direct
+162	crontab.guru	ok	200	https://crontab.guru/	Crontab.guru - The cron schedule expression generator	direct
+163	caniuse.com	ok	200	https://caniuse.com/	Can I use... Support tables for HTML5, CSS3, etc	direct
+164	devdocs.io	ok	200	https://devdocs.io/	DevDocs API Documentation	direct
+165	codebeautify.org	ok	200	https://codebeautify.org/	Code Beautify and Code Formatter For Developers - to Beautify, Validate, Minify, JSON, XML	reader
+166	transform.tools	ok	200	https://transform.tools/	Transform	direct
+167	carbon.now.sh	ok	200	https://carbon.now.sh/	Carbon | Create and share beautiful images of your source code	direct
+168	ray.so	ok	200	https://www.ray.so/	Create beautiful images of your code	direct
+169	shields.io	ok	200	https://shields.io/	Shields.io	direct
+170	phind.com	bot-wall	403	https://www.phind.com/	Just a moment...	direct
+171	codepen.io	bot-wall	403	https://codepen.io/	Just a moment...	direct
+172	stackblitz.com	ok	200	https://stackblitz.com/	StackBlitz | Instant Dev Environments | Click. Code. Done.	direct
+173	hoppscotch.io	ok	200	https://hoppscotch.io/	Hoppscotch • Open source API development ecosystem	direct
+174	dbdiagram.io	ok	200	https://dbdiagram.io/	Database Diagram Tool - Free ER Diagram Design	reader
+175	readme.so	ok	200	https://readme.so/	readme.so	reader
+176	choosealicense.com	ok	200	https://choosealicense.com/	Choose an open source license	reader
+177	toptal.com/developers/gitignore	ok	200	https://www.toptal.com/developers/gitignore	gitignore.io - Create Useful .gitignore Files For Your Project	direct
+178	pagespeed.web.dev	ok	200	https://pagespeed.web.dev/	PageSpeed Insights	direct
+179	dnschecker.org	bot-wall	403	https://dnschecker.org/	Just a moment...	direct
+180	ipinfo.io	ok	200	https://ipinfo.io/	IP Data Intelligence for Developers &amp; Enterprises | IPinfo	direct
+181	it-tools.tech	ok	200	https://it-tools.tech/	IT Tools - Handy online tools for developers	direct
+182	gchq.github.io	ok	200	https://gchq.github.io/CyberChef/	CyberChef	reader
+183	jwt.io	ok	200	https://www.jwt.io/	JSON Web Tokens - jwt.io	direct
+184	webhook.site	ok	200	https://webhook.site/	Webhook.site - Test, transform and automate Web requests and emails	direct
+185	godbolt.org	ok	200	https://godbolt.org/	Compiler Explorer	direct
+186	jsfiddle.net	ok	200	https://jsfiddle.net/	JSFiddle - React, Tailwind, and code Playground	direct
+187	codesandbox.io	ok	200	https://codesandbox.io/	CodeSandbox: Instant Cloud Development Environments	direct
+188	pythontutor.com	ok	200	https://pythontutor.com/	Python Tutor - Python Online Compiler with Visual Debugger	direct
+189	devhints.io	ok	200	https://devhints.io/	Devhints — TL;DR for developer documentation	direct
+190	tldr.sh	ok	200	https://tldr.sh/	tldr pages	direct
+191	ohshitgit.com	ok	200	https://ohshitgit.com/	Oh Shit, Git!?!	direct
+192	learngitbranching.js.org	ok	200	https://learngitbranching.js.org/	Learn Git Branching	direct
+193	realfavicongenerator.net	ok	200	https://realfavicongenerator.net/	Favicon Generator for perfect icons on all browsers	direct
+194	publicapis.dev	ok	200	https://publicapis.dev/	A Collaborative List Of 1400+ Public APIs For Developers	direct
+195	animista.net	ok	200	https://animista.net/	Animista - On-Demand CSS Animations Library	direct
+196	easings.net	ok	200	https://easings.net/	Easing Functions Cheat Sheet	reader
+197	dicebear.com	ok	200	https://www.dicebear.com/	DiceBear | Open Source Avatar Generator, Library &amp; API	direct
+198	tableconvert.com	ok	200	https://tableconvert.com/	Table Convert - Free Online Table Converter and Generator	direct
+199	responsively.app	ok	200	https://responsively.app/	Responsively App - A Web Developer's Browser	reader
+200	vercel.com	ok	200	https://vercel.com/	Agentic Infrastructure - Vercel	direct
+201	netlify.com	ok	200	https://www.netlify.com/	Where apps come to life | Netlify	direct
+202	pages.cloudflare.com	ok	200	https://www.cloudflare.com/products/pages/	Cloudflare Pages - Serverless Full-Stack Platform	direct
+203	education.github.com/pack	ok	200	https://education.github.com/pack	GitHub Student Developer Pack - GitHub Education	direct
+204	excalidraw.com	ok	200	https://excalidraw.com/	Excalidraw Whiteboard	direct
+205	tldraw.com	ok	200	https://www.tldraw.com/	tldraw • very good free whiteboard	direct
+206	miro.com	ok	200	https://miro.com/	AI Innovation Workspace | Miro	direct
+207	notion.so	ok	200	https://www.notion.com/	A shared brain for your team and agents | Notion	direct
+208	obsidian.md	ok	200	https://obsidian.md/	Obsidian - Sharpen your thinking	direct
+209	cryptpad.fr	ok	200	https://cryptpad.fr/	CryptPad: Collaboration suite, encrypted and open-source	direct
+210	app.diagrams.net	ok	200	https://app.diagrams.net/	Flowchart Maker &amp; Online Diagram Software	direct
+211	mermaid.live	ok	200	https://mermaid.live/	Online FlowChart & Diagrams Editor	reader
+212	simplenote.com	ok	200	https://simplenote.com/	Simplenote	direct
+213	pomofocus.io	ok	200	https://pomofocus.io/	Pomodoro Timer Online - Pomofocus	direct
+214	clockify.me	ok	200	https://clockify.me/	Clockify™ - Time Tracking Software	direct
+215	when2meet.com	ok	200	https://www.when2meet.com/	When2meet	direct
+216	raindrop.io	ok	200	https://raindrop.io/	Raindrop.io — All-in-one bookmark manager	direct
+217	trello.com	ok	200	https://trello.com/	Capture, organize, and tackle your to-dos from anywhere	direct
+218	joplinapp.org	ok	200	https://joplinapp.org/	Joplin website	reader
+219	cal.com	ok	200	https://cal.com/	Cal.com | Scheduling Software for Online Bookings	direct
+220	temp-mail.org	bot-wall	403	https://temp-mail.org/	Attention Required! | Cloudflare	direct
+221	10minutemail.com	bot-wall	403	https://10minutemail.com/	Just a moment...	direct
+222	privnote.com	bot-wall	403	https://privnote.com/	Attention Required! | Cloudflare	direct
+223	file.io	ok	200	https://www.file.io/	file.io - Super simple file sharing	direct
+224	accountkiller.com	ok	200	https://www.accountkiller.com/en/home	home - ACCOUNTKILLER.COM	direct
+225	simplelogin.io	ok	200	https://simplelogin.io/	SimpleLogin | Open source anonymous email service	direct
+226	crypt.ee	ok	200	https://crypt.ee/	Cryptee | Encrypted Secure Photo Storage & Encrypted Documents Editor	direct
+227	haveibeenpwned.com	ok	200	https://haveibeenpwned.com/	Have I Been Pwned: Check if your email address has been exposed in a data breach	direct
+228	virustotal.com	ok	200	https://www.virustotal.com:443/gui/	VirusTotal	direct
+229	whoer.net	bot-wall	403	https://whoer.net/	Just a moment...	direct
+230	bitwarden.com	ok	200	https://bitwarden.com/	Best Password Manager for Business, Enterprise & Personal | Bitwarden | Bitwarden	direct
+231	proton.me	ok	200	https://proton.me/	Proton: Privacy by default	direct
+232	signal.org	ok	200	https://signal.org/	Signal >> Home	direct
+233	privacyguides.org	ok	200	https://www.privacyguides.org/	Privacy Guides	direct
+234	tosdr.org	ok	200	https://tosdr.org/en	Home Page - ToS;DR	direct
+235	2fa.directory	ok	200	https://2fa.directory/int/	2FA Directory	direct
+236	coveryourtracks.eff.org	ok	200	https://coveryourtracks.eff.org/	Cover Your Tracks	direct
+237	ninite.com	ok	200	https://ninite.com/	Ninite - Install or Update Multiple Apps at Once	direct
+238	keepassxc.org	ok	200	https://keepassxc.org/	KeePassXC Password Manager	direct
+239	cryptomator.org	ok	200	https://cryptomator.org/	Cryptomator - Free & Open-Source Cloud Storage Encryption	direct
+240	veracrypt.io	ok	200	https://veracrypt.io/	VeraCrypt - Free Open source disk encryption with strong security for the Paranoid	direct
+241	torproject.org	ok	200	https://www.torproject.org/	Tor Project | Anonymity Online	direct
+242	ssllabs.com	ok	200	https://www.ssllabs.com/ssltest/	SSL Server Test (Powered by Qualys SSL Labs)	direct
+243	securityheaders.com	bot-wall	403	https://securityheaders.com/	Just a moment...	direct
+244	urlscan.io	ok	200	https://urlscan.io/	URL and website scanner - urlscan.io	direct
+245	shodan.io	ok	200	https://www.shodan.io/	Shodan Search Engine	direct
+246	wolframalpha.com	ok	200	https://www.wolframalpha.com/	Wolfram|Alpha: Computational Intelligence	direct
+247	alternativeto.net	bot-wall	403	https://alternativeto.net/	Just a moment...	direct
+248	downdetector.com	bot-wall	403	https://downdetector.com/	Downdetector	direct
+249	flightradar24.com	bot-wall	403	https://www.flightradar24.com/	Just a moment...	direct
+250	camelcamelcamel.com	bot-wall	403	https://camelcamelcamel.com/	Just a moment...	direct
+251	thereviewindex.com	ok	200	https://thereviewindex.com/	thereviewindex - Review Analysis for Amazon Reviews	direct
+252	fast.com	ok	200	https://fast.com/	Internet Speed Test | Fast.com	direct
+253	speedtest.net	ok	200	https://www.speedtest.net/	Speedtest by Ookla - The Global Broadband Speed Test	direct
+254	wetransfer.com	ok	200	https://wetransfer.com/	WeTransfer | Send Large Files Fast	direct
+255	xe.com	ok	200	https://www.xe.com/	Xe: Currency Exchange Rates and International Money Transfers	direct
+256	timeanddate.com	ok	200	https://www.timeanddate.com/	timeanddate.com	direct
+257	taxifarefinder.com	ok	200	https://www.taxifarefinder.com/	Price Estimator &amp; Cost Calculator:	direct
+258	omnicalculator.com	ok	200	https://www.omnicalculator.com/	Omni Calculator	direct
+259	windy.com	ok	200	https://www.windy.com/	Windy: Wind map &amp; weather forecast	direct
+260	earth.nullschool.net	ok	200	https://earth.nullschool.net/	earth :: a global map of wind, weather, and ocean conditions	direct
+261	openstreetmap.org	ok	200	https://www.openstreetmap.org/	OpenStreetMap	direct
+262	keepa.com	ok	200	https://keepa.com/	Keepa - Amazon Price Tracker	direct
+263	pairdrop.net	ok	200	https://pairdrop.net/	PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.	direct
+264	manualslib.com	bot-wall	403	https://www.manualslib.com/	Just a moment...	direct
+265	ifixit.com	ok	200	https://www.ifixit.com/	iFixit: The Free Repair Manual	direct
+266	neal.fun	bot-wall	403	https://neal.fun/	Just a moment...	direct
+267	desmos.com	ok	200	https://www.desmos.com/calculator	Desmos | Graphing Calculator	direct
+268	geogebra.org	ok	200	https://www.geogebra.org/	GeoGebra - the world’s favorite, free math tools used by over 100 million students and tea	direct
+269	wttr.in	ok	200	https://wttr.in/	wttr.in — Weather Report	direct
+270	thetruesize.com	ok	200	https://thetruesize.com/	The True Size Of ...	direct
+271	rome2rio.com	bot-wall	403	https://www.rome2rio.com/	Just a moment...	direct
+272	what3words.com	ok	200	https://what3words.com/attracts.quietly.ruffle?redirect=true	what3words /// The simplest way to talk about location	direct
+273	wormhole.app	ok	200	https://wormhole.app/	Wormhole - Simple, private file sharing	direct
+274	hemingwayapp.com	ok	200	https://hemingwayapp.com/	Hemingway Editor	direct
+275	languagetool.org	ok	200	https://languagetool.org/	Free AI Grammar Checker - LanguageTool	direct
+276	deepl.com	ok	200	https://www.deepl.com/en/translator	DeepL Translator | World&#x27;s Most Accurate Translator	direct
+277	quillbot.com	bot-wall	403	https://quillbot.com/	Just a moment...	direct
+278	perplexity.ai	ok	200	https://www.perplexity.ai/	Perplexity	direct
+279	claude.ai	bot-wall	403	https://claude.ai/	Just a moment...	direct
+280	you.com	ok	200	https://you.com/	You.com | Search and inference for AI	direct
+281	chatgpt.com	ok	200	https://chatgpt.com/	ChatGPT: Chat, Work, Create &amp; Code with AI	direct
+282	gemini.google.com	ok	200	https://gemini.google.com/		direct
+283	chat.mistral.ai	bot-wall	403	https://chat.mistral.ai/	Just a moment...	direct
+284	copilot.com	ok	200	https://copilot.com/	Microsoft Copilot | Sign in	direct
+285	powerthesaurus.org	bot-wall	403	https://www.powerthesaurus.org/	Just a moment...	direct
+286	etymonline.com	ok	200	https://www.etymonline.com/	Just a moment...	reader
+287	rhymezone.com	ok	200	https://www.rhymezone.com/	RhymeZone rhyming dictionary and thesaurus	direct
+288	ttsmaker.com	bot-wall	403	https://ttsmaker.com/	Just a moment...	direct
+289	otter.ai	ok	200	https://otter.ai/	Otter Meeting Agent - AI Notetaker, Transcription, Insights	direct
+290	forvo.com	bot-wall	403	https://forvo.com/	Just a moment...	direct
+291	flowcv.com	ok	200	https://flowcv.com/	Free Online Resume Builder | CV Maker (Free) | FlowCV	direct
+292	rxresu.me	ok	200	https://rxresu.me/	Free resume builder with PDF &amp; Word downloads | Reactive Resume	direct
+293	levels.fyi	ok	200	https://www.levels.fyi/	Levels.fyi | Salaries &amp; Tools to Level Up Your Career	direct
+294	layoffs.fyi	ok	200	https://layoffs.fyi/	Layoffs.fyi - Tech and Startup Layoff Tracker	direct
+295	remoteok.com	ok	200	https://remoteok.com/	Remote Jobs in Programming, Design, Sales and more #OpenSalaries	direct
+296	musclewiki.com	bot-wall	403	https://musclewiki.com/	Attention Required! | Cloudflare	direct
+297	darebee.com	ok	200	https://darebee.com/	DAREBEE - Home Workouts	direct
+298	examine.com	bot-wall	429	https://examine.com/	Vercel Security Checkpoint	direct
+299	cronometer.com	ok	200	https://cronometer.com/	The Most Accurate Nutrition Tracking App &amp; Calorie Counter | Cronometer	direct
+300	medlineplus.gov	ok	200	https://medlineplus.gov/	MedlinePlus - Health Information from the National Library of Medicine	direct
