@@ -1,22 +1,22 @@
 <a id="top"></a>
 <div align="center">
 
-<a href="https://moh4696.github.io/300-free-resource-websites/"><img src="docs/assets/banner.png" alt="300 Free Resource Websites: hand-picked, every link checked" width="100%"></a>
+<a href="https://free300.pages.dev/"><img src="docs/assets/banner.png" alt="300 Free Resource Websites: hand-picked, every link checked" width="100%"></a>
 
 ### 300 genuinely useful free websites across 19 categories.<br>Every link checked. Every catch spelled out.
 
-<a href="https://moh4696.github.io/300-free-resource-websites/"><img alt="Open the website" src="https://img.shields.io/badge/open_the_website-ff3d2e?style=for-the-badge&logoColor=white"></a>
+<a href="https://free300.pages.dev/"><img alt="Open the website" src="https://img.shields.io/badge/open_the_website-ff3d2e?style=for-the-badge&logoColor=white"></a>
 <img alt="300 sites" src="https://img.shields.io/badge/sites-300-ffd23f?style=for-the-badge&labelColor=141414">
 <img alt="19 categories" src="https://img.shields.io/badge/categories-19-7b95ff?style=for-the-badge&labelColor=141414">
 <img alt="Links checked 2026-12-06" src="https://img.shields.io/badge/links_checked-2026--12--06-3ccf8e?style=for-the-badge&labelColor=141414">
 
-**[Website](https://moh4696.github.io/300-free-resource-websites/)** · [Categories](#categories) · [Labels](#labels) · [How links are checked](#how-links-are-checked) · [Contribute](#contributing)
+**[Website](https://free300.pages.dev/)** · [Categories](#categories) · [Labels](#labels) · [How links are checked](#how-links-are-checked) · [Contribute](#contributing)
 
 </div>
 
 ---
 
-The [website](https://moh4696.github.io/300-free-resource-websites/) has instant search (<kbd>⌘</kbd> <kbd>K</kbd>), filters by cost, a random pick, saved sites and dark mode. On GitHub, jump to a category below or press <kbd>Ctrl/⌘</kbd> <kbd>F</kbd>.
+The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kbd>K</kbd>), filters by cost, a random pick, saved sites and dark mode. On GitHub, jump to a category below or press <kbd>Ctrl/⌘</kbd> <kbd>F</kbd>.
 
 <a id="labels"></a>
 
@@ -73,7 +73,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🎧 Media, Streaming & Audio
 
-<sub>01 · 23 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/media">open on the website</a></sub>
+<sub>01 · 23 sites · <a href="https://free300.pages.dev/#/c/media">open on the website</a></sub>
 
 *Download, stream and listen: free TV, radio, music, sound effects and browser audio editors.*
 
@@ -109,7 +109,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🎨 Image, Photo & Design Tools
 
-<sub>02 · 18 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/image">open on the website</a></sub>
+<sub>02 · 18 sites · <a href="https://free300.pages.dev/#/c/image">open on the website</a></sub>
 
 *Edit, compress, upscale and clean up images, with free Photoshop and Illustrator alternatives.*
 
@@ -140,7 +140,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🧩 Icons, Vectors & UI Assets
 
-<sub>03 · 15 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/icons">open on the website</a></sub>
+<sub>03 · 15 sites · <a href="https://free300.pages.dev/#/c/icons">open on the website</a></sub>
 
 *Open-licensed icon sets, SVG patterns, gradients and contrast checkers for UI work.*
 
@@ -168,7 +168,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## ✏️ Illustrations
 
-<sub>04 · 6 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/illustrations">open on the website</a></sub>
+<sub>04 · 6 sites · <a href="https://free300.pages.dev/#/c/illustrations">open on the website</a></sub>
 
 *Free illustration libraries you can recolor, pose and drop into any project.*
 
@@ -187,7 +187,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 📷 Free Stock Photos & Video
 
-<sub>05 · 14 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/stock">open on the website</a></sub>
+<sub>05 · 14 sites · <a href="https://free300.pages.dev/#/c/stock">open on the website</a></sub>
 
 *Free stock photos and video, most of it usable commercially with no attribution.*
 
@@ -214,7 +214,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🔤 Fonts & Typography
 
-<sub>06 · 9 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/fonts">open on the website</a></sub>
+<sub>06 · 9 sites · <a href="https://free300.pages.dev/#/c/fonts">open on the website</a></sub>
 
 *Open-license typefaces, independent foundries and tools to preview and pair fonts.*
 
@@ -236,7 +236,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 📄 PDF, Documents & File Conversion
 
-<sub>07 · 14 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/pdf">open on the website</a></sub>
+<sub>07 · 14 sites · <a href="https://free300.pages.dev/#/c/pdf">open on the website</a></sub>
 
 *Merge, edit, convert and compare documents, plus full office suites at no cost.*
 
@@ -263,7 +263,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 📚 Free Books & Libraries
 
-<sub>08 · 9 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/books">open on the website</a></sub>
+<sub>08 · 9 sites · <a href="https://free300.pages.dev/#/c/books">open on the website</a></sub>
 
 *Public-domain classics, audiobooks and open-access academic books. Grey sites are flagged.*
 
@@ -285,7 +285,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🎓 Free Courses & Learning
 
-<sub>09 · 33 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/courses">open on the website</a></sub>
+<sub>09 · 33 sites · <a href="https://free300.pages.dev/#/c/courses">open on the website</a></sub>
 
 *University lectures, coding curricula, language apps and practice platforms.*
 
@@ -331,7 +331,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🔬 Research & Academic
 
-<sub>10 · 18 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/research">open on the website</a></sub>
+<sub>10 · 18 sites · <a href="https://free300.pages.dev/#/c/research">open on the website</a></sub>
 
 *Search papers, map citations, find open datasets and manage your references.*
 
@@ -362,7 +362,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 💻 Developer Tools
 
-<sub>11 · 35 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/developer">open on the website</a></sub>
+<sub>11 · 35 sites · <a href="https://free300.pages.dev/#/c/developer">open on the website</a></sub>
 
 *Regex, cron, JWT, API clients, playgrounds and cheatsheets for daily dev work.*
 
@@ -410,7 +410,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🧱 Web & UI Generators
 
-<sub>12 · 5 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/web">open on the website</a></sub>
+<sub>12 · 5 sites · <a href="https://free300.pages.dev/#/c/web">open on the website</a></sub>
 
 *CSS animations, easings, avatars and table converters you can paste straight into code.*
 
@@ -428,7 +428,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## ☁️ Free Hosting & Cloud
 
-<sub>13 · 4 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/hosting">open on the website</a></sub>
+<sub>13 · 4 sites · <a href="https://free300.pages.dev/#/c/hosting">open on the website</a></sub>
 
 *Deploy sites for free and claim the student developer pack.*
 
@@ -445,7 +445,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🗂️ Whiteboards, Notes & Productivity
 
-<sub>14 · 16 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/productivity">open on the website</a></sub>
+<sub>14 · 16 sites · <a href="https://free300.pages.dev/#/c/productivity">open on the website</a></sub>
 
 *Whiteboards, notes, diagrams, timers, schedulers and bookmark managers.*
 
@@ -474,7 +474,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🔒 Privacy & Security
 
-<sub>15 · 26 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/privacy">open on the website</a></sub>
+<sub>15 · 26 sites · <a href="https://free300.pages.dev/#/c/privacy">open on the website</a></sub>
 
 *Burner email, password managers, encryption, breach checks and site scanners.*
 
@@ -513,7 +513,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 🧰 Everyday Utilities & Checkers
 
-<sub>16 · 28 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/utilities">open on the website</a></sub>
+<sub>16 · 28 sites · <a href="https://free300.pages.dev/#/c/utilities">open on the website</a></sub>
 
 *Speed tests, price trackers, weather maps, calculators, file drops and trip planners.*
 
@@ -554,7 +554,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## ✍️ Writing, Language & AI Assistants
 
-<sub>17 · 17 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/writing">open on the website</a></sub>
+<sub>17 · 17 sites · <a href="https://free300.pages.dev/#/c/writing">open on the website</a></sub>
 
 *Grammar checkers, translators, AI assistants, thesauruses and text-to-speech.*
 
@@ -584,7 +584,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 💼 Career & Job Hunting
 
-<sub>18 · 5 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/career">open on the website</a></sub>
+<sub>18 · 5 sites · <a href="https://free300.pages.dev/#/c/career">open on the website</a></sub>
 
 *Resume builders, real salary data and remote job boards.*
 
@@ -602,7 +602,7 @@ The [website](https://moh4696.github.io/300-free-resource-websites/) has instant
 
 ## 💪 Health & Fitness
 
-<sub>19 · 5 sites · <a href="https://moh4696.github.io/300-free-resource-websites/#/c/health">open on the website</a></sub>
+<sub>19 · 5 sites · <a href="https://free300.pages.dev/#/c/health">open on the website</a></sub>
 
 *Exercise guides, workout plans, nutrition tracking and trusted health info.*
 
