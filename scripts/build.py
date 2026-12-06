@@ -16,7 +16,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "Moh4696/300-free-resource-websites"
-PAGES = "https://moh4696.github.io/300-free-resource-websites/"
+PAGES = "https://free300.pages.dev/"
 COSTS = {"free": "🟢&nbsp;Free", "tier": "🟡&nbsp;Free&nbsp;tier", "grey": "⚠️&nbsp;Legally&nbsp;grey"}
 # Riso inks for category colors: (fill for blocks, deep ink that passes contrast as text on paper)
 INKS = {

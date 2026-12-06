@@ -81,7 +81,7 @@ h1 .sub {{ display: block; font-size: .56em; letter-spacing: -.045em; margin-top
     <div class="strip">{"".join(f'<i style="flex:{counts[c["slug"]]};background:{INKS[c["ink"]][0]}"></i>' for c in cats)}</div>
   </div>
 </div>
-<div class="url"><span>{len(cats)} CATEGORIES · ONE HONEST LINE EACH</span><span>moh4696.github.io/300-free-resource-websites</span></div>
+<div class="url"><span>{len(cats)} CATEGORIES · ONE HONEST LINE EACH</span><span>free300.pages.dev</span></div>
 </body></html>"""
 
 
