@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "media",
+    "name": "Media, Streaming & Audio",
+    "short": "Media & Audio",
+    "emoji": "🎧",
+    "ink": "red",
+    "blurb": "Download, stream and listen: free TV, radio, music, sound effects and browser audio editors."
+  },
+  {
+    "slug": "image",
+    "name": "Image, Photo & Design Tools",
+    "short": "Image & Design",
+    "emoji": "🎨",
+    "ink": "cobalt",
+    "blurb": "Edit, compress, upscale and clean up images, with free Photoshop and Illustrator alternatives."
+  },
+  {
+    "slug": "icons",
+    "name": "Icons, Vectors & UI Assets",
+    "short": "Icons & UI",
+    "emoji": "🧩",
+    "ink": "yellow",
+    "blurb": "Open-licensed icon sets, SVG patterns, gradients and contrast checkers for UI work."
+  },
+  {
+    "slug": "illustrations",
+    "name": "Illustrations",
+    "short": "Illustrations",
+    "emoji": "✏️",
+    "ink": "pink",
+    "blurb": "Free illustration libraries you can recolor, pose and drop into any project."
+  },
+  {
+    "slug": "stock",
+    "name": "Free Stock Photos & Video",
+    "short": "Stock Media",
+    "emoji": "📷",
+    "ink": "green",
+    "blurb": "Free stock photos and video, most of it usable commercially with no attribution."
+  },
+  {
+    "slug": "fonts",
+    "name": "Fonts & Typography",
+    "short": "Fonts",
+    "emoji": "🔤",
+    "ink": "orange",
+    "blurb": "Open-license typefaces, independent foundries and tools to preview and pair fonts."
+  },
+  {
+    "slug": "pdf",
+    "name": "PDF, Documents & File Conversion",
+    "short": "PDF & Docs",
+    "emoji": "📄",
+    "ink": "violet",
+    "blurb": "Merge, edit, convert and compare documents, plus full office suites at no cost."
+  },
+  {
+    "slug": "books",
+    "name": "Free Books & Libraries",
+    "short": "Books",
+    "emoji": "📚",
+    "ink": "teal",
+    "blurb": "Public-domain classics, audiobooks and open-access academic books. Grey sites are flagged."
+  },
+  {
+    "slug": "courses",
+    "name": "Free Courses & Learning",
+    "short": "Courses",
+    "emoji": "🎓",
+    "ink": "green",
+    "blurb": "University lectures, coding curricula, language apps and practice platforms."
+  },
+  {
+    "slug": "research",
+    "name": "Research & Academic",
+    "short": "Research",
+    "emoji": "🔬",
+    "ink": "violet",
+    "blurb": "Search papers, map citations, find open datasets and manage your references."
+  },
+  {
+    "slug": "developer",
+    "name": "Developer Tools",
+    "short": "Developer",
+    "emoji": "💻",
+    "ink": "yellow",
+    "blurb": "Regex, cron, JWT, API clients, playgrounds and cheatsheets for daily dev work."
+  },
+  {
+    "slug": "web",
+    "name": "Web & UI Generators",
+    "short": "Web & UI",
+    "emoji": "🧱",
+    "ink": "cobalt",
+    "blurb": "CSS animations, easings, avatars and table converters you can paste straight into code."
+  },
+  {
+    "slug": "hosting",
+    "name": "Free Hosting & Cloud",
+    "short": "Hosting",
+    "emoji": "☁️",
+    "ink": "teal",
+    "blurb": "Deploy sites for free and claim the student developer pack."
+  },
+  {
+    "slug": "productivity",
+    "name": "Whiteboards, Notes & Productivity",
+    "short": "Productivity",
+    "emoji": "🗂️",
+    "ink": "red",
+    "blurb": "Whiteboards, notes, diagrams, timers, schedulers and bookmark managers."
+  },
+  {
+    "slug": "privacy",
+    "name": "Privacy & Security",
+    "short": "Privacy",
+    "emoji": "🔒",
+    "ink": "pink",
+    "blurb": "Burner email, password managers, encryption, breach checks and site scanners."
+  },
+  {
+    "slug": "utilities",
+    "name": "Everyday Utilities & Checkers",
+    "short": "Utilities",
+    "emoji": "🧰",
+    "ink": "orange",
+    "blurb": "Speed tests, price trackers, weather maps, calculators, file drops and trip planners."
+  },
+  {
+    "slug": "writing",
+    "name": "Writing, Language & AI Assistants",
+    "short": "Writing & AI",
+    "emoji": "✍️",
+    "ink": "cobalt",
+    "blurb": "Grammar checkers, translators, AI assistants, thesauruses and text-to-speech."
+  },
+  {
+    "slug": "career",
+    "name": "Career & Job Hunting",
+    "short": "Career",
+    "emoji": "💼",
+    "ink": "violet",
+    "blurb": "Resume builders, real salary data and remote job boards."
+  },
+  {
+    "slug": "health",
+    "name": "Health & Fitness",
+    "short": "Health",
+    "emoji": "💪",
+    "ink": "green",
+    "blurb": "Exercise guides, workout plans, nutrition tracking and trusted health info."
+  }
+]
