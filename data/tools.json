@@ -298,5 +298,6 @@
   {"n": 297, "name": "darebee.com", "url": "https://darebee.com/", "cat": "health", "cost": "free", "oss": false, "review": "Thousands of free, printable workout programs. Donation-run nonprofit, no ads."},
   {"n": 298, "name": "examine.com", "url": "https://examine.com/", "cat": "health", "cost": "tier", "oss": false, "review": "Evidence-based summaries of supplement and nutrition research. Basics free; deep-dives paid."},
   {"n": 299, "name": "cronometer.com", "url": "https://cronometer.com/", "cat": "health", "cost": "tier", "oss": false, "review": "Nutrition tracking with unusually accurate micronutrient data. Free tier is fully functional."},
-  {"n": 300, "name": "medlineplus.gov", "url": "https://medlineplus.gov/", "cat": "health", "cost": "free", "oss": false, "review": "Trusted, ad-free health information from the US National Library of Medicine. Free."}
+  {"n": 300, "name": "medlineplus.gov", "url": "https://medlineplus.gov/", "cat": "health", "cost": "free", "oss": false, "review": "Trusted, ad-free health information from the US National Library of Medicine. Free."},
+  {"n": 301, "name": "prefecturestea.com/japanese-tea-tools", "url": "https://www.prefecturestea.com/japanese-tea-tools", "cat": "health", "cost": "free", "oss": false, "review": "13 free browser tools for Japanese tea brewing, MAFF/MEXT/USDA caffeine estimation, and a 21-day coffee-to-matcha switch planner. No login; run by an independent tea shop."}
 ]

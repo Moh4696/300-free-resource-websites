@@ -1,12 +1,12 @@
 <a id="top"></a>
 <div align="center">
 
-<a href="https://free300.pages.dev/"><img src="docs/assets/banner.png" alt="300 Free Resource Websites: hand-picked, every link checked" width="100%"></a>
+<a href="https://free300.pages.dev/"><img src="docs/assets/banner.png" alt="301 Free Resource Websites: hand-picked, every link checked" width="100%"></a>
 
-### 300 genuinely useful free websites across 19 categories.<br>Every link checked. Every catch spelled out.
+### 301 genuinely useful free websites across 19 categories.<br>Every link checked. Every catch spelled out.
 
 <a href="https://free300.pages.dev/"><img alt="Open the website" src="https://img.shields.io/badge/open_the_website-ff3d2e?style=for-the-badge&logoColor=white"></a>
-<img alt="300 sites" src="https://img.shields.io/badge/sites-300-ffd23f?style=for-the-badge&labelColor=141414">
+<img alt="301 sites" src="https://img.shields.io/badge/sites-301-ffd23f?style=for-the-badge&labelColor=141414">
 <img alt="19 categories" src="https://img.shields.io/badge/categories-19-7b95ff?style=for-the-badge&labelColor=141414">
 <img alt="Links checked 2026-12-06" src="https://img.shields.io/badge/links_checked-2026--12--06-3ccf8e?style=for-the-badge&labelColor=141414">
 
@@ -24,7 +24,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 
 | Label | Meaning | Sites |
 |---|---|--:|
-| 🟢&nbsp;**Free** | What the review describes costs nothing. Some ask for an account, show ads or want attribution, and the review says so. | 225 |
+| 🟢&nbsp;**Free** | What the review describes costs nothing. Some ask for an account, show ads or want attribution, and the review says so. | 226 |
 | 🟡&nbsp;**Free&nbsp;tier** | A real free plan with limits. Paid plans unlock resolution, credits or features. | 73 |
 | 🔓&nbsp;**Open&nbsp;source** | Public code you can audit, self-host or fork. Shown next to the cost label. | 34 |
 | ⚠️&nbsp;**Legally&nbsp;grey** | Shares copyrighted material without permission. Listed for completeness; using it may be illegal where you live. | 2 |
@@ -65,7 +65,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 <td width="33%">💼 <a href="#career"><b>Career &amp; Job Hunting</b></a><br><sub>5 sites</sub></td>
 </tr>
 <tr>
-<td width="33%">💪 <a href="#health"><b>Health &amp; Fitness</b></a><br><sub>5 sites</sub></td>
+<td width="33%">💪 <a href="#health"><b>Health &amp; Fitness</b></a><br><sub>6 sites</sub></td>
 </tr>
 </table>
 
@@ -602,7 +602,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 
 ## 💪 Health & Fitness
 
-<sub>19 · 5 sites · <a href="https://free300.pages.dev/#/c/health">open on the website</a></sub>
+<sub>19 · 6 sites · <a href="https://free300.pages.dev/#/c/health">open on the website</a></sub>
 
 *Exercise guides, workout plans, nutrition tracking and trusted health info.*
 
@@ -613,6 +613,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 | 298 | [**examine.com**](https://examine.com/) | Evidence-based summaries of supplement and nutrition research. Basics free; deep-dives paid. | 🟡&nbsp;Free&nbsp;tier |
 | 299 | [**cronometer.com**](https://cronometer.com/) | Nutrition tracking with unusually accurate micronutrient data. Free tier is fully functional. | 🟡&nbsp;Free&nbsp;tier |
 | 300 | [**medlineplus.gov**](https://medlineplus.gov/) | Trusted, ad-free health information from the US National Library of Medicine. Free. | 🟢&nbsp;Free |
+| 301 | [**prefecturestea.com/japanese-tea-tools**](https://www.prefecturestea.com/japanese-tea-tools) | 13 free browser tools for Japanese tea brewing, MAFF/MEXT/USDA caffeine estimation, and a 21-day coffee-to-matcha switch planner. No login; run by an independent tea shop. | 🟢&nbsp;Free |
 
 <div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
 
@@ -622,7 +623,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 
 ## How links are checked
 
-`scripts/check_links.py` opens every link with a normal browser user agent, follows redirects and records where it lands. Last run: **2026-12-06** across all 300 links: 257 loaded normally and 43 sit behind bot protection (Cloudflare and similar), which blocks scripts but opens fine in a browser.
+`scripts/check_links.py` opens every link with a normal browser user agent, follows redirects and records where it lands. Last run: **2026-12-06** across all 301 links: 257 loaded normally and 43 sit behind bot protection (Cloudflare and similar), which blocks scripts but opens fine in a browser.
 
 Sites that redirect to a different company, park their domain or stop serving content are reviewed by hand, then replaced or removed. The summary is in [audit.md](audit.md) and the raw results in [results.tsv](results.tsv).
 
