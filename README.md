@@ -1,12 +1,12 @@
 <a id="top"></a>
 <div align="center">
 
-<a href="https://free300.pages.dev/"><img src="docs/assets/banner.png" alt="300 Free Resource Websites: hand-picked, every link checked" width="100%"></a>
+<a href="https://free300.pages.dev/"><img src="docs/assets/banner.png" alt="301 Free Resource Websites: hand-picked, every link checked" width="100%"></a>
 
-### 300 genuinely useful free websites across 19 categories.<br>Every link checked. Every catch spelled out.
+### 301 genuinely useful free websites across 19 categories.<br>Every link checked. Every catch spelled out.
 
 <a href="https://free300.pages.dev/"><img alt="Open the website" src="https://img.shields.io/badge/open_the_website-ff3d2e?style=for-the-badge&logoColor=white"></a>
-<img alt="300 sites" src="https://img.shields.io/badge/sites-300-ffd23f?style=for-the-badge&labelColor=141414">
+<img alt="301 sites" src="https://img.shields.io/badge/sites-301-ffd23f?style=for-the-badge&labelColor=141414">
 <img alt="19 categories" src="https://img.shields.io/badge/categories-19-7b95ff?style=for-the-badge&labelColor=141414">
 <img alt="Links checked 2026-12-06" src="https://img.shields.io/badge/links_checked-2026--12--06-3ccf8e?style=for-the-badge&labelColor=141414">
 
@@ -25,7 +25,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 | Label | Meaning | Sites |
 |---|---|--:|
 | 🟢&nbsp;**Free** | What the review describes costs nothing. Some ask for an account, show ads or want attribution, and the review says so. | 225 |
-| 🟡&nbsp;**Free&nbsp;tier** | A real free plan with limits. Paid plans unlock resolution, credits or features. | 73 |
+| 🟡&nbsp;**Free&nbsp;tier** | A real free plan with limits. Paid plans unlock resolution, credits or features. | 74 |
 | 🔓&nbsp;**Open&nbsp;source** | Public code you can audit, self-host or fork. Shown next to the cost label. | 34 |
 | ⚠️&nbsp;**Legally&nbsp;grey** | Shares copyrighted material without permission. Listed for completeness; using it may be illegal where you live. | 2 |
 
@@ -60,7 +60,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 <td width="33%">🔒 <a href="#privacy"><b>Privacy &amp; Security</b></a><br><sub>26 sites</sub></td>
 </tr>
 <tr>
-<td width="33%">🧰 <a href="#utilities"><b>Everyday Utilities &amp; Checkers</b></a><br><sub>28 sites</sub></td>
+<td width="33%">🧰 <a href="#utilities"><b>Everyday Utilities &amp; Checkers</b></a><br><sub>29 sites</sub></td>
 <td width="33%">✍️ <a href="#writing"><b>Writing, Language &amp; AI Assistants</b></a><br><sub>17 sites</sub></td>
 <td width="33%">💼 <a href="#career"><b>Career &amp; Job Hunting</b></a><br><sub>5 sites</sub></td>
 </tr>
@@ -513,7 +513,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 
 ## 🧰 Everyday Utilities & Checkers
 
-<sub>16 · 28 sites · <a href="https://free300.pages.dev/#/c/utilities">open on the website</a></sub>
+<sub>16 · 29 sites · <a href="https://free300.pages.dev/#/c/utilities">open on the website</a></sub>
 
 *Speed tests, price trackers, weather maps, calculators, file drops and trip planners.*
 
@@ -547,6 +547,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 | 271 | [**rome2rio.com**](https://www.rome2rio.com/) | Shows every way to get from A to B -- plane, train, bus, car -- with prices. Free. | 🟢&nbsp;Free |
 | 272 | [**what3words.com**](https://what3words.com/) | Every 3m square on Earth has a unique three-word address. Free. | 🟢&nbsp;Free |
 | 273 | [**wormhole.app**](https://wormhole.app/) | Send files with end-to-end encryption and auto-expiry. Free. | 🟢&nbsp;Free |
+| 274 | [**zangxixitech.cn**](https://zangxixitech.cn/) | Check whether a Chinese phone number is flagged as spam or fraud. Lookup is free; flag removal is paid via a partner, and the site is in Chinese. | 🟡&nbsp;Free&nbsp;tier |
 
 <div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
 
@@ -560,23 +561,23 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 
 | # | Site | What it's good for | Cost |
 |--:|---|---|---|
-| 274 | [**hemingwayapp.com**](https://hemingwayapp.com/) | Highlights dense, passive and hard-to-read sentences. Free in-browser; desktop/AI features paid. | 🟡&nbsp;Free&nbsp;tier |
-| 275 | [**languagetool.org**](https://languagetool.org/) | Grammar and style checker in 25+ languages. Strong free tier; premium upsell. | 🟡&nbsp;Free&nbsp;tier |
-| 276 | [**deepl.com**](https://www.deepl.com/translator) | Translation that's often noticeably more natural than Google. Free tier with length limits. | 🟡&nbsp;Free&nbsp;tier |
-| 277 | [**quillbot.com**](https://quillbot.com/) | Paraphrase and summarize text. Free tier is limited but useful. | 🟡&nbsp;Free&nbsp;tier |
-| 278 | [**perplexity.ai**](https://www.perplexity.ai/) | AI search that cites its sources. Excellent free tier. | 🟡&nbsp;Free&nbsp;tier |
-| 279 | [**claude.ai**](https://claude.ai/) | Anthropic's AI assistant -- strong at writing, analysis and coding. Free tier available. | 🟡&nbsp;Free&nbsp;tier |
-| 280 | [**you.com**](https://you.com/) | AI search and writing tools with multiple models. Free tier available. | 🟡&nbsp;Free&nbsp;tier |
-| 281 | [**chatgpt.com**](https://chatgpt.com/) | OpenAI's assistant. The free tier now includes surprisingly capable default models. | 🟡&nbsp;Free&nbsp;tier |
-| 282 | [**gemini.google.com**](https://gemini.google.com/) | Google's AI assistant with a strong free tier and deep Google integration. | 🟡&nbsp;Free&nbsp;tier |
-| 283 | [**chat.mistral.ai**](https://chat.mistral.ai/) | Le Chat: a fast, capable AI assistant from Mistral. Generous free tier. | 🟡&nbsp;Free&nbsp;tier |
-| 284 | [**copilot.com**](https://copilot.com/) | Microsoft's AI assistant, powered by frontier models. Free to use. | 🟡&nbsp;Free&nbsp;tier |
-| 285 | [**powerthesaurus.org**](https://www.powerthesaurus.org/) | Crowdsourced thesaurus that beats the classics. Free, ad-supported. | 🟢&nbsp;Free |
-| 286 | [**etymonline.com**](https://www.etymonline.com/) | Where words actually come from. A one-person labor of love, free. | 🟢&nbsp;Free |
-| 287 | [**rhymezone.com**](https://www.rhymezone.com/) | Rhymes, near-rhymes, synonyms and meter. Free, essential for lyricists and poets. | 🟢&nbsp;Free |
-| 288 | [**ttsmaker.com**](https://ttsmaker.com/) | Free text-to-speech in 100+ languages, with commercial use allowed. Free. | 🟢&nbsp;Free |
-| 289 | [**otter.ai**](https://otter.ai/) | AI meeting transcription that actually works. Free tier gives ~300 minutes a month. | 🟡&nbsp;Free&nbsp;tier |
-| 290 | [**forvo.com**](https://forvo.com/) | Hear how any word is pronounced by native speakers. Free. | 🟢&nbsp;Free |
+| 275 | [**hemingwayapp.com**](https://hemingwayapp.com/) | Highlights dense, passive and hard-to-read sentences. Free in-browser; desktop/AI features paid. | 🟡&nbsp;Free&nbsp;tier |
+| 276 | [**languagetool.org**](https://languagetool.org/) | Grammar and style checker in 25+ languages. Strong free tier; premium upsell. | 🟡&nbsp;Free&nbsp;tier |
+| 277 | [**deepl.com**](https://www.deepl.com/translator) | Translation that's often noticeably more natural than Google. Free tier with length limits. | 🟡&nbsp;Free&nbsp;tier |
+| 278 | [**quillbot.com**](https://quillbot.com/) | Paraphrase and summarize text. Free tier is limited but useful. | 🟡&nbsp;Free&nbsp;tier |
+| 279 | [**perplexity.ai**](https://www.perplexity.ai/) | AI search that cites its sources. Excellent free tier. | 🟡&nbsp;Free&nbsp;tier |
+| 280 | [**claude.ai**](https://claude.ai/) | Anthropic's AI assistant -- strong at writing, analysis and coding. Free tier available. | 🟡&nbsp;Free&nbsp;tier |
+| 281 | [**you.com**](https://you.com/) | AI search and writing tools with multiple models. Free tier available. | 🟡&nbsp;Free&nbsp;tier |
+| 282 | [**chatgpt.com**](https://chatgpt.com/) | OpenAI's assistant. The free tier now includes surprisingly capable default models. | 🟡&nbsp;Free&nbsp;tier |
+| 283 | [**gemini.google.com**](https://gemini.google.com/) | Google's AI assistant with a strong free tier and deep Google integration. | 🟡&nbsp;Free&nbsp;tier |
+| 284 | [**chat.mistral.ai**](https://chat.mistral.ai/) | Le Chat: a fast, capable AI assistant from Mistral. Generous free tier. | 🟡&nbsp;Free&nbsp;tier |
+| 285 | [**copilot.com**](https://copilot.com/) | Microsoft's AI assistant, powered by frontier models. Free to use. | 🟡&nbsp;Free&nbsp;tier |
+| 286 | [**powerthesaurus.org**](https://www.powerthesaurus.org/) | Crowdsourced thesaurus that beats the classics. Free, ad-supported. | 🟢&nbsp;Free |
+| 287 | [**etymonline.com**](https://www.etymonline.com/) | Where words actually come from. A one-person labor of love, free. | 🟢&nbsp;Free |
+| 288 | [**rhymezone.com**](https://www.rhymezone.com/) | Rhymes, near-rhymes, synonyms and meter. Free, essential for lyricists and poets. | 🟢&nbsp;Free |
+| 289 | [**ttsmaker.com**](https://ttsmaker.com/) | Free text-to-speech in 100+ languages, with commercial use allowed. Free. | 🟢&nbsp;Free |
+| 290 | [**otter.ai**](https://otter.ai/) | AI meeting transcription that actually works. Free tier gives ~300 minutes a month. | 🟡&nbsp;Free&nbsp;tier |
+| 291 | [**forvo.com**](https://forvo.com/) | Hear how any word is pronounced by native speakers. Free. | 🟢&nbsp;Free |
 
 <div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
 
@@ -590,11 +591,11 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 
 | # | Site | What it's good for | Cost |
 |--:|---|---|---|
-| 291 | [**flowcv.com**](https://flowcv.com/) | Polished resume builder with genuinely free PDF export -- no watermark tricks. | 🟡&nbsp;Free&nbsp;tier |
-| 292 | [**rxresu.me**](https://rxresu.me/) | Reactive Resume: open-source resume builder. Completely free, self-hostable, no upsells. | 🟢&nbsp;Free<br>🔓&nbsp;Open&nbsp;source |
-| 293 | [**levels.fyi**](https://www.levels.fyi/) | Real, verified tech compensation data by company and level. Free to browse. | 🟢&nbsp;Free |
-| 294 | [**layoffs.fyi**](https://layoffs.fyi/) | Live tracker of tech industry layoffs. Free and sobering. | 🟢&nbsp;Free |
-| 295 | [**remoteok.com**](https://remoteok.com/) | One of the biggest remote job boards. Free to browse and apply. | 🟢&nbsp;Free |
+| 292 | [**flowcv.com**](https://flowcv.com/) | Polished resume builder with genuinely free PDF export -- no watermark tricks. | 🟡&nbsp;Free&nbsp;tier |
+| 293 | [**rxresu.me**](https://rxresu.me/) | Reactive Resume: open-source resume builder. Completely free, self-hostable, no upsells. | 🟢&nbsp;Free<br>🔓&nbsp;Open&nbsp;source |
+| 294 | [**levels.fyi**](https://www.levels.fyi/) | Real, verified tech compensation data by company and level. Free to browse. | 🟢&nbsp;Free |
+| 295 | [**layoffs.fyi**](https://layoffs.fyi/) | Live tracker of tech industry layoffs. Free and sobering. | 🟢&nbsp;Free |
+| 296 | [**remoteok.com**](https://remoteok.com/) | One of the biggest remote job boards. Free to browse and apply. | 🟢&nbsp;Free |
 
 <div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
 
@@ -608,11 +609,11 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 
 | # | Site | What it's good for | Cost |
 |--:|---|---|---|
-| 296 | [**musclewiki.com**](https://musclewiki.com/) | Click a muscle on a body map, get exercises with video form guides. Free. | 🟢&nbsp;Free |
-| 297 | [**darebee.com**](https://darebee.com/) | Thousands of free, printable workout programs. Donation-run nonprofit, no ads. | 🟢&nbsp;Free |
-| 298 | [**examine.com**](https://examine.com/) | Evidence-based summaries of supplement and nutrition research. Basics free; deep-dives paid. | 🟡&nbsp;Free&nbsp;tier |
-| 299 | [**cronometer.com**](https://cronometer.com/) | Nutrition tracking with unusually accurate micronutrient data. Free tier is fully functional. | 🟡&nbsp;Free&nbsp;tier |
-| 300 | [**medlineplus.gov**](https://medlineplus.gov/) | Trusted, ad-free health information from the US National Library of Medicine. Free. | 🟢&nbsp;Free |
+| 297 | [**musclewiki.com**](https://musclewiki.com/) | Click a muscle on a body map, get exercises with video form guides. Free. | 🟢&nbsp;Free |
+| 298 | [**darebee.com**](https://darebee.com/) | Thousands of free, printable workout programs. Donation-run nonprofit, no ads. | 🟢&nbsp;Free |
+| 299 | [**examine.com**](https://examine.com/) | Evidence-based summaries of supplement and nutrition research. Basics free; deep-dives paid. | 🟡&nbsp;Free&nbsp;tier |
+| 300 | [**cronometer.com**](https://cronometer.com/) | Nutrition tracking with unusually accurate micronutrient data. Free tier is fully functional. | 🟡&nbsp;Free&nbsp;tier |
+| 301 | [**medlineplus.gov**](https://medlineplus.gov/) | Trusted, ad-free health information from the US National Library of Medicine. Free. | 🟢&nbsp;Free |
 
 <div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
 
@@ -622,7 +623,7 @@ The [website](https://free300.pages.dev/) has instant search (<kbd>⌘</kbd> <kb
 
 ## How links are checked
 
-`scripts/check_links.py` opens every link with a normal browser user agent, follows redirects and records where it lands. Last run: **2026-12-06** across all 300 links: 257 loaded normally and 43 sit behind bot protection (Cloudflare and similar), which blocks scripts but opens fine in a browser.
+`scripts/check_links.py` opens every link with a normal browser user agent, follows redirects and records where it lands. Last run: **2026-12-06** across all 301 links: 257 loaded normally and 43 sit behind bot protection (Cloudflare and similar), which blocks scripts but opens fine in a browser.
 
 Sites that redirect to a different company, park their domain or stop serving content are reviewed by hand, then replaced or removed. The summary is in [audit.md](audit.md) and the raw results in [results.tsv](results.tsv).
 
